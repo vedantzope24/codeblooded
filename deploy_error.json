@@ -1,0 +1,4 @@
+{
+  "stack": "Error: Transaction not confirmed after 10 rounds\n    at Object.waitForConfirmation (C:\\Users\\ADMIN\\OneDrive\\CodeBlooded\\node_modules\\algosdk\\dist\\cjs\\wait.js:51:11)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async main (C:\\Users\\ADMIN\\OneDrive\\CodeBlooded\\deploy.cjs:437:20)",
+  "message": "Transaction not confirmed after 10 rounds"
+}
